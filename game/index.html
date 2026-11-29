@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SCRAPYARD SKYLINE: bolt a tower, bridge the gap, launch the cart — 7 parts, 3 trials, 1 wrecking ball</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #241a12; }
+  #game { position: fixed; inset: 0; margin: auto; display: block; touch-action: none; }
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Scrapyard Skyline: a golden-hour scrapyard physics sandbox. Build towers, bridges and flying machines from salvaged parts, then test them against the wrecking ball and the wind."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
